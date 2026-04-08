@@ -18,7 +18,7 @@ Sistema web conceitual voltado à gestão de pessoas, com foco em organização,
 
 ---
 
-**Principais características dos meus sites:**
+## ⚙️ Principais características dos meus sites:
 - Layout moderno e totalmente responsivo (desktop, tablet e mobile)
 - Navegação simples e intuitiva
 - Estrutura organizada e fácil de manter
